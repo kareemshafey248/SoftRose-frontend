@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Soft Rose — Premium Egyptian Paper Products Since 1974</title>
+  <meta name="description" content="Soft Rose is Egypt's leading manufacturer of premium paper hygiene products. Explore our full range of tissue rolls, facial tissues, kitchen towels, and more." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== CURSOR ===== -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- ===== PRELOADER ===== -->
+  <div class="preloader" id="preloader">
+    <div class="preloader__inner">
+      <svg class="preloader__rose" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M40 10 C40 10, 60 20, 60 40 C60 60, 40 70, 40 70 C40 70, 20 60, 20 40 C20 20, 40 10, 40 10Z" stroke="#D4A0B0" stroke-width="1.5" fill="none"/>
+        <path d="M40 20 C40 20, 55 27, 55 40 C55 53, 40 60, 40 60 C40 60, 25 53, 25 40 C25 27, 40 20, 40 20Z" stroke="#E8C4D0" stroke-width="1.5" fill="none"/>
+        <circle cx="40" cy="40" r="8" fill="#D4A0B0" opacity="0.6"/>
+      </svg>
+      <div class="preloader__text">
+        <span>S</span><span>O</span><span>F</span><span>T</span>
+        <span class="preloader__dot"> </span>
+        <span>R</span><span>O</span><span>S</span><span>E</span>
+      </div>
+      <div class="preloader__bar"><div class="preloader__fill"></div></div>
+    </div>
+  </div>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="nav" id="nav">
+    <div class="nav__logo">
+      <svg class="nav__logo-icon" viewBox="0 0 40 40" fill="none">
+        <path d="M20 4 C20 4, 32 11, 32 20 C32 29, 20 36, 20 36 C20 36, 8 29, 8 20 C8 11, 20 4, 20 4Z" stroke="currentColor" stroke-width="1.2" fill="none"/>
+        <circle cx="20" cy="20" r="4" fill="currentColor" opacity="0.5"/>
+      </svg>
+      <span class="nav__logo-text">Soft Rose</span>
+    </div>
+    <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="#home" class="nav__link" data-section="home">Home</a></li>
+      <li><a href="#products" class="nav__link" data-section="products">Products</a></li>
+      <li><a href="#categories" class="nav__link" data-section="categories">Categories</a></li>
+      <li><a href="#about" class="nav__link" data-section="about">About Us</a></li>
+      <li><a href="#contact" class="nav__link" data-section="contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="nav__cta btn btn--outline">Inquire Now</a>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero__bg">
+      <canvas class="hero__canvas" id="heroCanvas"></canvas>
+      <div class="hero__gradient"></div>
+    </div>
+    <div class="hero__content container">
+      <div class="hero__badge reveal-up">Premium Egyptian Quality</div>
+      <h1 class="hero__title reveal-up">
+        <span class="hero__title-line">Pure. Soft.</span>
+        <span class="hero__title-line hero__title-accent">Egyptian.</span>
+      </h1>
+      <p class="hero__subtitle reveal-up">
+        Since 1974 — Egypt's finest paper hygiene products crafted with precision, delivered with care. Trusted by homes, hotels, hospitals and restaurants across the region.
+      </p>
+      <div class="hero__actions reveal-up">
+        <a href="#products" class="btn btn--primary" id="heroCta">
+          <span>Explore Products</span>
+          <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </a>
+        <a href="#about" class="btn btn--ghost">Our Story</a>
+      </div>
+
+      <div class="hero__stats reveal-up">
+        <div class="hero__stat">
+          <span class="hero__stat-num" data-count="50">0</span><span>+</span>
+          <p>Years of Excellence</p>
+        </div>
+        <div class="hero__stat-divider"></div>
+        <div class="hero__stat">
+          <span class="hero__stat-num" data-count="12">0</span><span>+</span>
+          <p>Product Lines</p>
+        </div>
+        <div class="hero__stat-divider"></div>
+        <div class="hero__stat">
+          <span class="hero__stat-num" data-count="100">0</span><span>%</span>
+          <p>Egyptian Capital</p>
+        </div>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== TICKER ===== -->
+  <div class="ticker">
+    <div class="ticker__track">
+      <span>Soft Pack</span><span class="ticker__dot">✦</span>
+      <span>Jumpo Roll XL</span><span class="ticker__dot">✦</span>
+      <span>Mega Roll L</span><span class="ticker__dot">✦</span>
+      <span>Smart Roll</span><span class="ticker__dot">✦</span>
+      <span>Toilet Dolphin</span><span class="ticker__dot">✦</span>
+      <span>Facial 500 Tissues</span><span class="ticker__dot">✦</span>
+      <span>Kitchen Towels</span><span class="ticker__dot">✦</span>
+      <span>Maxi Roll XXL</span><span class="ticker__dot">✦</span>
+      <!-- duplicate for seamless loop -->
+      <span>Soft Pack</span><span class="ticker__dot">✦</span>
+      <span>Jumpo Roll XL</span><span class="ticker__dot">✦</span>
+      <span>Mega Roll L</span><span class="ticker__dot">✦</span>
+      <span>Smart Roll</span><span class="ticker__dot">✦</span>
+      <span>Toilet Dolphin</span><span class="ticker__dot">✦</span>
+      <span>Facial 500 Tissues</span><span class="ticker__dot">✦</span>
+      <span>Kitchen Towels</span><span class="ticker__dot">✦</span>
+      <span>Maxi Roll XXL</span><span class="ticker__dot">✦</span>
+    </div>
+  </div>
+
+  <!-- ===== CATEGORIES ===== -->
+  <section class="categories" id="categories">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag reveal-up">Collections</span>
+        <h2 class="section-title reveal-up">Shop by Category</h2>
+        <p class="section-desc reveal-up">Four premium collections crafted for every need</p>
+      </div>
+      <div class="categories__grid">
+        <div class="cat-card reveal-up" data-filter="rolls" id="catRolls">
+          <div class="cat-card__icon">
+            <svg viewBox="0 0 64 64" fill="none">
+              <rect x="16" y="12" width="32" height="40" rx="16" stroke="currentColor" stroke-width="1.5"/>
+              <rect x="22" y="18" width="20" height="28" rx="10" fill="currentColor" opacity="0.15"/>
+              <line x1="22" y1="32" x2="42" y2="32" stroke="currentColor" stroke-width="1" opacity="0.5"/>
+            </svg>
+          </div>
+          <h3>Tissue Rolls</h3>
+          <p>Jumbo, Mega & Smart varieties</p>
+          <span class="cat-card__count">6 products</span>
+        </div>
+        <div class="cat-card reveal-up" data-filter="facial" id="catFacial">
+          <div class="cat-card__icon">
+            <svg viewBox="0 0 64 64" fill="none">
+              <rect x="12" y="20" width="40" height="28" rx="6" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M20 20V16a4 4 0 018 0v4" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M36 20V16a4 4 0 018 0v4" stroke="currentColor" stroke-width="1.5"/>
+              <line x1="20" y1="30" x2="44" y2="30" stroke="currentColor" stroke-width="1" opacity="0.5"/>
+              <line x1="20" y1="36" x2="44" y2="36" stroke="currentColor" stroke-width="1" opacity="0.5"/>
+            </svg>
+          </div>
+          <h3>Facial Tissues</h3>
+          <p>Soft packs & boxes</p>
+          <span class="cat-card__count">3 products</span>
+        </div>
+        <div class="cat-card reveal-up" data-filter="kitchen" id="catKitchen">
+          <div class="cat-card__icon">
+            <svg viewBox="0 0 64 64" fill="none">
+              <ellipse cx="32" cy="20" rx="14" ry="6" stroke="currentColor" stroke-width="1.5"/>
+              <rect x="18" y="20" width="28" height="24" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M18 32 Q32 36 46 32" stroke="currentColor" stroke-width="1" opacity="0.5"/>
+            </svg>
+          </div>
+          <h3>Kitchen Towels</h3>
+          <p>Absorbent & classic varieties</p>
+          <span class="cat-card__count">3 products</span>
+        </div>
+        <div class="cat-card reveal-up" data-filter="hotel" id="catHotel">
+          <div class="cat-card__icon">
+            <svg viewBox="0 0 64 64" fill="none">
+              <path d="M16 48V20l16-10 16 10v28" stroke="currentColor" stroke-width="1.5"/>
+              <rect x="26" y="34" width="12" height="14" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M22 28h4v6h-4zM38 28h4v6h-4z" stroke="currentColor" stroke-width="1"/>
+            </svg>
+          </div>
+          <h3>Hotel & B2B</h3>
+          <p>Bulk solutions for businesses</p>
+          <span class="cat-card__count">All lines</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRODUCTS ===== -->
+  <section class="products" id="products">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag reveal-up">Our Range</span>
+        <h2 class="section-title reveal-up">All Products</h2>
+        <p class="section-desc reveal-up">Premium quality tissue products for every lifestyle</p>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="products__filters reveal-up">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="rolls">Tissue Rolls</button>
+        <button class="filter-btn" data-filter="facial">Facial</button>
+        <button class="filter-btn" data-filter="kitchen">Kitchen</button>
+      </div>
+
+      <!-- Products Grid -->
+      <div class="products__grid" id="productsGrid">
+
+        <!-- 1. Jumpo Roll XL -->
+        <article class="product-card reveal-up" data-category="rolls" id="prodJumpoXL">
+          <div class="product-card__badge">Bestseller</div>
+          <div class="product-card__img-wrap">
+            <img src="https://www.softrose.com.eg/wp-content/uploads/2023/05/Jumpo-Roll.png"
+                 alt="Jumpo Roll XL" class="product-card__img"
+                 onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+            <div class="product-card__img-fallback" style="display:none">
+              <svg viewBox="0 0 80 80" fill="none"><rect x="20" y="10" width="40" height="60" rx="20" stroke="currentColor" stroke-width="2" opacity="0.3"/><circle cx="40" cy="40" r="12" fill="currentColor" opacity="0.15"/></svg>
+            </div>
+            <div class="product-card__glow"></div>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__cat">Multi-Purpose Roll</span>
+            <h3 class="product-card__name">Jumpo Roll XL</h3>
+            <p class="product-card__desc">Extra-large jumbo roll with superior softness and extended length. Perfect for heavy-duty daily use at home or office.</p>
+            <div class="product-card__features">
+              <span>✓ Extra Length</span>
+              <span>✓ 2-Ply Soft</span>
+              <span>✓ Perforated</span>
+            </div>
+            <button class="product-card__btn">View Details</button>
+          </div>
+        </article>
+
+        <!-- 2. Mega Roll L -->
+        <article class="product-card reveal-up" data-category="rolls" id="prodMegaL">
+          <div class="product-card__img-wrap">
+            <img src="https://www.softrose.com.eg/wp-content/uploads/2023/05/Mega-Roll.png"
+                 alt="Mega Roll L" class="product-card__img"
+                 onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+            <div class="product-card__img-fallback" style="display:none">
+              <svg viewBox="0 0 80 80" fill="none"><rect x="20" y="10" width="40" height="60" rx="20" stroke="currentColor" stroke-width="2" opacity="0.3"/></svg>
+            </div>
+            <div class="product-card__glow"></div>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__cat">Multi-Purpose Roll</span>
+            <h3 class="product-card__name">Mega Roll L</h3>
+            <p class="product-card__desc">Large-format mega roll delivering impressive value and consistent quality in every sheet for home and professional use.</p>
+            <div class="product-card__features">
+              <span>✓ Large Format</span>
+              <span>✓ High Value</span>
+              <span>✓ Durable</span>
+            </div>
+            <button class="product-card__btn">View Details</button>
+          </div>
+        </article>
+
+        <!-- 3. Smart Roll -->
+        <article class="product-card reveal-up" data-category="rolls" id="prodSmartRoll">
+          <div class="product-card__img-wrap">
+            <img src="https://www.softrose.com.eg/wp-content/uploads/2023/05/Smart-Roll-.png"
+                 alt="Smart Roll" class="product-card__img"
+                 onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+            <div class="product-card__img-fallback" style="display:none">
+              <svg viewBox="0 0 80 80" fill="none"><rect x="20" y="10" width="40" height="60" rx="20" stroke="currentColor" stroke-width="2" opacity="0.3"/></svg>
+            </div>
+            <div class="product-card__glow"></div>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__cat">Multi-Purpose Roll</span>
+            <h3 class="product-card__name">Smart Roll</h3>
+            <p class="product-card__desc">Smart everyday tissue roll with optimized dimensions for standard dispensers — smart choice for smart living.</p>
+            <div class="product-card__features">
+              <span>✓ Smart Size</span>
+              <span>✓ Eco-Friendly</span>
+              <span>✓ Soft Touch</span>
+            </div>
+            <button class="product-card__btn">View Details</button>
+          </div>
+        </article>
+
+        <!-- 4. Toilet Jumpo Roll 2 Rolls -->
+        <article class="product-card reveal-up" data-category="rolls" id="prodToiletJumpo">
+          <div class="product-card__img-wrap">
+            <img src="https://www.softrose.com.eg/wp-content/uploads/2023/05/Toilet-Roll-Tissue-Jumpo-2-Roll.png"
+                 alt="Toilet Jumpo Roll 2 Rolls" class="product-card__img"
+                 onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+            <div class="product-card__img-fallback" style="display:none">
+              <svg viewBox="0 0 80 80" fill="none"><rect x="10" y="10" width="25" height="60" rx="12" stroke="currentColor" stroke-width="2" opacity="0.3"/><rect x="45" y="10" width="25" height="60" rx="12" stroke="currentColor" stroke-width="2" opacity="0.3"/></svg>
+            </div>
+            <div class="product-card__glow"></div>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__cat">Toilet Roll</span>
+            <h3 class="product-card__name">Toilet Jumpo Roll <em>2 Rolls</em></h3>
+            <p class="product-card__desc">Twin-pack jumbo toilet rolls providing long-lasting softness and reliability for every bathroom in the home.</p>
+            <div class="product-card__features">
+              <span>✓ Twin Pack</span>
+              <span>✓ Jumbo Size</span>
+              <span>✓ Bathroom Ready</span>
+            </div>
+            <button class="product-card__btn">View Details</button>
+          </div>
+        </article>
+
+        <!-- 5. Toilet Dolphin 24 Rolls -->
+        <article class="product-card reveal-up" data-category="rolls" id="prodDolphin24">
+          <div class="product-card__badge product-card__badge--blue">Best Value</div>
+          <div class="product-card__img-wrap">
+            <img src="https://www.softrose.com.eg/wp-content/uploads/2023/05/Dolphin-Toilet-Tissue-24-Roll.png"
+                 alt="Toilet Dolphin 24 Rolls" class="product-card__img"
+                 onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+            <div class="product-card__img-fallback" style="display:none">
+              <svg viewBox="0 0 80 80" fill="none"><rect x="8" y="8" width="64" height="64" rx="8" stroke="currentColor" stroke-width="2" opacity="0.2"/><text x="40" y="45" text-anchor="middle" font-size="16" fill="currentColor" opacity="0.4">24</text></svg>
+            </div>
+            <div class="product-card__glow"></div>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__cat">Toilet Roll — Bulk Pack</span>
+            <h3 class="product-card__name">Toilet Dolphin <em>24 Rolls</em></h3>
+            <p class="product-card__desc">Economy 24-roll pack of Dolphin toilet tissue — the perfect bulk solution for families, hotels, and facilities management.</p>
+            <div class="product-card__features">
+              <span>✓ 24-Roll Pack</span>
+              <span>✓ Economy</span>
+              <span>✓ B2B Ready</span>
+            </div>
+            <button class="product-card__btn">View Details</button>
+          </div>
+        </article>
+
+        <!-- 6. Toilet Dolphin 2 Rolls -->
+        <article class="product-card reveal-up" data-category="rolls" id="prodDolphin2">
+          <div class="product-card__img-wrap">
+            <img src="https://www.softrose.com.eg/wp-content/uploads/2023/05/Dolphin-Toilet-Tissue-24-Roll.png"
+                 alt="Toilet Dolphin 2 Rolls" class="product-card__img"
+                 onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+            <div class="product-card__img-fallback" style="display:none">
+              <svg viewBox="0 0 80 80" fill="none"><rect x="15" y="10" width="22" height="60" rx="11" stroke="currentColor" stroke-width="2" opacity="0.3"/><rect x="43" y="10" width="22" height="60" rx="11" stroke="currentColor" stroke-width="2" opacity="0.3"/></svg>
+            </div>
+            <div class="product-card__glow"></div>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__cat">Toilet Roll</span>
+            <h3 class="product-card__name">Toilet Dolphin <em>2 Rolls</em></h3>
+            <p class="product-card__desc">Compact twin-pack Dolphin toilet tissue. Smooth, hygienic, and gentle — ideal for everyday households.</p>
+            <div class="product-card__features">
+              <span>✓ Twin Pack</span>
+              <span>✓ Hygienic</span>
+              <span>✓ Gentle Touch</span>
+            </div>
+            <button class="product-card__btn">View Details</button>
+          </div>
+        </article>
+
+        <!-- 7. Soft Pack 100 Tissues -->
+        <article class="product-card reveal-up" data-category="facial" id="prodSoftPack">
+          <div class="product-card__img-wrap">
+            <img src="https://www.softrose.com.eg/wp-content/uploads/2023/05/Soft-rose-100-Tissues-.png"
+                 alt="Soft Pack 100 Tissues" class="product-card__img"
+                 onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+            <div class="product-card__img-fallback" style="display:none">
+              <svg viewBox="0 0 80 80" fill="none"><rect x="10" y="20" width="60" height="40" rx="6" stroke="currentColor" stroke-width="2" opacity="0.3"/></svg>
+            </div>
+            <div class="product-card__glow"></div>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__cat">Soft Pack</span>
+            <h3 class="product-card__name">Soft Pack <em>100 Tissues</em></h3>
+            <p class="product-card__desc">Pocket-sized softpack with 100 premium 2-ply tissues. Ultra-gentle on skin, perfect for on-the-go freshness.</p>
+            <div class="product-card__features">
+              <span>✓ 100 Sheets</span>
+              <span>✓ 2-Ply</span>
+              <span>✓ Pocket Size</span>
+            </div>
+            <button class="product-card__btn">View Details</button>
+          </div>
+        </article>
+
+        <!-- 8. Facial 500 Tissues -->
+        <article class="product-card reveal-up" data-category="facial" id="prodFacial500">
+          <div class="product-card__img-wrap">
+            <img src="https://www.softrose.com.eg/wp-content/uploads/2023/05/500-Tissues-.png"
+                 alt="Facial 500 Tissues" class="product-card__img"
+                 onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+            <div class="product-card__img-fallback" style="display:none">
+              <svg viewBox="0 0 80 80" fill="none"><rect x="10" y="15" width="60" height="50" rx="6" stroke="currentColor" stroke-width="2" opacity="0.3"/><line x1="10" y1="30" x2="70" y2="30" stroke="currentColor" stroke-width="1" opacity="0.3"/></svg>
+            </div>
+            <div class="product-card__glow"></div>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__cat">Facial Tissues</span>
+            <h3 class="product-card__name">Facial <em>500 Tissues</em></h3>
+            <p class="product-card__desc">Generous 500-count facial tissue box delivering long-lasting supply with premium softness for family use.</p>
+            <div class="product-card__features">
+              <span>✓ 500 Count</span>
+              <span>✓ Box Format</span>
+              <span>✓ Dermatologically Safe</span>
+            </div>
+            <button class="product-card__btn">View Details</button>
+          </div>
+        </article>
+
+        <!-- 9. Facial Smart 500 Tissues -->
+        <article class="product-card reveal-up" data-category="facial" id="prodFacialSmart">
+          <div class="product-card__badge">New</div>
+          <div class="product-card__img-wrap">
+            <img src="https://www.softrose.com.eg/wp-content/uploads/2023/05/500-Tissues-Smart-.png"
+                 alt="Facial Smart 500 Tissues" class="product-card__img"
+                 onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+            <div class="product-card__img-fallback" style="display:none">
+              <svg viewBox="0 0 80 80" fill="none"><rect x="10" y="15" width="60" height="50" rx="6" stroke="currentColor" stroke-width="2" opacity="0.3"/></svg>
+            </div>
+            <div class="product-card__glow"></div>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__cat">Facial Tissues — Smart Edition</span>
+            <h3 class="product-card__name">Facial Smart <em>500</em></h3>
+            <p class="product-card__desc">The smart upgrade — 500 premium facial tissues with enhanced softness technology for sensitive skin care.</p>
+            <div class="product-card__features">
+              <span>✓ Smart Soft</span>
+              <span>✓ Sensitive Skin</span>
+              <span>✓ 500 Count</span>
+            </div>
+            <button class="product-card__btn">View Details</button>
+          </div>
+        </article>
+
+        <!-- 10. Kitchen Absorbent Towels 6 Rolls -->
+        <article class="product-card reveal-up" data-category="kitchen" id="prodKitchen6">
+          <div class="product-card__img-wrap">
+            <img src="https://www.softrose.com.eg/wp-content/uploads/2023/05/Mega-Roll.png"
+                 alt="Kitchen Absorbent Towels 6 Rolls" class="product-card__img"
+                 onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+            <div class="product-card__img-fallback" style="display:none">
+              <svg viewBox="0 0 80 80" fill="none"><ellipse cx="40" cy="24" rx="18" ry="8" stroke="currentColor" stroke-width="2" opacity="0.3"/><rect x="22" y="24" width="36" height="32" stroke="currentColor" stroke-width="2" opacity="0.3"/></svg>
+            </div>
+            <div class="product-card__glow"></div>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__cat">Kitchen Towels</span>
+            <h3 class="product-card__name">Kitchen Absorbent <em>6 Rolls</em></h3>
+            <p class="product-card__desc">High-absorption kitchen paper towels in a 6-roll pack. Tough on grease, gentle on surfaces — the kitchen essential.</p>
+            <div class="product-card__features">
+              <span>✓ 6-Roll Pack</span>
+              <span>✓ Super Absorbent</span>
+              <span>✓ Anti-Grease</span>
+            </div>
+            <button class="product-card__btn">View Details</button>
+          </div>
+        </article>
+
+        <!-- 11. Kitchen Absorbent Towels 2 Rolls -->
+        <article class="product-card reveal-up" data-category="kitchen" id="prodKitchen2">
+          <div class="product-card__img-wrap">
+            <img src="https://www.softrose.com.eg/wp-content/uploads/2023/05/Mega-Roll.png"
+                 alt="Kitchen Absorbent Towels 2 Rolls" class="product-card__img"
+                 onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+            <div class="product-card__img-fallback" style="display:none">
+              <svg viewBox="0 0 80 80" fill="none"><ellipse cx="40" cy="24" rx="18" ry="8" stroke="currentColor" stroke-width="2" opacity="0.3"/><rect x="22" y="24" width="36" height="32" stroke="currentColor" stroke-width="2" opacity="0.3"/></svg>
+            </div>
+            <div class="product-card__glow"></div>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__cat">Kitchen Towels</span>
+            <h3 class="product-card__name">Kitchen Absorbent <em>2 Rolls</em></h3>
+            <p class="product-card__desc">Compact 2-roll pack of absorbent kitchen towels. Perfect starter size with full professional performance.</p>
+            <div class="product-card__features">
+              <span>✓ 2-Roll Pack</span>
+              <span>✓ Compact</span>
+              <span>✓ Pro Grade</span>
+            </div>
+            <button class="product-card__btn">View Details</button>
+          </div>
+        </article>
+
+        <!-- 12. Kitchen Classic Towels 6 Rolls -->
+        <article class="product-card reveal-up" data-category="kitchen" id="prodKitchenClassic">
+          <div class="product-card__img-wrap">
+            <img src="https://www.softrose.com.eg/wp-content/uploads/2023/05/Mega-Roll.png"
+                 alt="Kitchen Classic Towels 6 Rolls" class="product-card__img"
+                 onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+            <div class="product-card__img-fallback" style="display:none">
+              <svg viewBox="0 0 80 80" fill="none"><ellipse cx="40" cy="24" rx="18" ry="8" stroke="currentColor" stroke-width="2" opacity="0.3"/></svg>
+            </div>
+            <div class="product-card__glow"></div>
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__cat">Kitchen Towels — Classic</span>
+            <h3 class="product-card__name">Kitchen Classic <em>6 Rolls</em></h3>
+            <p class="product-card__desc">Classic kitchen paper towels in a generous 6-roll pack. Reliable, strong, and economical for everyday kitchen tasks.</p>
+            <div class="product-card__features">
+              <span>✓ Classic Quality</span>
+              <span>✓ 6-Roll Value</span>
+              <span>✓ Reliable</span>
+            </div>
+            <button class="product-card__btn">View Details</button>
+          </div>
+        </article>
+
+      </div><!-- /grid -->
+    </div>
+  </section>
+
+  <!-- ===== MODAL ===== -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="modal">
+      <button class="modal__close" id="modalClose">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="1.5"/></svg>
+      </button>
+      <div class="modal__img-wrap">
+        <img src="" alt="" class="modal__img" id="modalImg"/>
+      </div>
+      <div class="modal__body">
+        <span class="modal__cat" id="modalCat"></span>
+        <h2 class="modal__title" id="modalTitle"></h2>
+        <p class="modal__desc" id="modalDesc"></p>
+        <div class="modal__features" id="modalFeatures"></div>
+        <a href="#contact" class="btn btn--primary" id="modalCta">Request a Quote</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== WHY SECTION ===== -->
+  <section class="why">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag reveal-up">Why Soft Rose</span>
+        <h2 class="section-title reveal-up">Crafted for Excellence</h2>
+      </div>
+      <div class="why__grid">
+        <div class="why-card reveal-up">
+          <div class="why-card__num">01</div>
+          <h3>50 Years of Mastery</h3>
+          <p>Founded in 1974 by Dr. Mohamed Suleiman, Soft Rose has mastered the art of premium paper manufacturing over five decades.</p>
+        </div>
+        <div class="why-card reveal-up">
+          <div class="why-card__num">02</div>
+          <h3>100% Egyptian Capital</h3>
+          <p>Proudly Egyptian through and through — our capital, our workforce, and our commitment to quality are all homegrown.</p>
+        </div>
+        <div class="why-card reveal-up">
+          <div class="why-card__num">03</div>
+          <h3>ISO-Level Quality Control</h3>
+          <p>Dedicated quality management teams with specialized engineers ensure every product meets the highest global standards.</p>
+        </div>
+        <div class="why-card reveal-up">
+          <div class="why-card__num">04</div>
+          <h3>Continuous Innovation</h3>
+          <p>We continuously upgrade our production lines to expand capacity while maintaining the legendary Soft Rose quality.</p>
+        </div>
+        <div class="why-card reveal-up">
+          <div class="why-card__num">05</div>
+          <h3>Trusted by Industries</h3>
+          <p>Hotels, hospitals, restaurants, and administrative buildings all rely on Soft Rose for reliable, premium hygiene solutions.</p>
+        </div>
+        <div class="why-card reveal-up">
+          <div class="why-card__num">06</div>
+          <h3>Safety & Wellbeing</h3>
+          <p>Our dedicated occupational health and safety committees ensure a secure, healthy working environment for all our staff.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about" id="about">
+    <div class="about__bg">
+      <div class="about__particle" style="--x:20%;--y:30%;--s:200px;--d:0s"></div>
+      <div class="about__particle" style="--x:70%;--y:60%;--s:300px;--d:3s"></div>
+      <div class="about__particle" style="--x:50%;--y:80%;--s:150px;--d:6s"></div>
+    </div>
+    <div class="container about__container">
+      <div class="about__content">
+        <span class="section-tag reveal-up">Our Story</span>
+        <h2 class="section-title reveal-up">Egypt's Finest Since 1974</h2>
+        <div class="about__text reveal-up">
+          <p>Soft Rose is an Egyptian joint-stock company with 100% Egyptian capital, founded by <strong>Dr. Mohamed Suleiman</strong> in 1974. Today, it stands as one of Egypt's largest paper tissue manufacturers.</p>
+          <p>We produce a comprehensive range of sanitary paper products — kitchen rolls, toilet rolls, facial tissues, soft packs, pocket tissues — serving homes, hotels, restaurants, administrative buildings, and hospitals with premium quality.</p>
+          <p>Our commitment to quality is backed by world-class production infrastructure, continuously upgraded to meet growing market demands while maintaining the excellence that defines Soft Rose.</p>
+        </div>
+        <div class="about__ceo reveal-up">
+          <div class="about__ceo-img">
+            <svg viewBox="0 0 80 80" fill="none">
+              <circle cx="40" cy="30" r="18" stroke="currentColor" stroke-width="1.5" opacity="0.4"/>
+              <path d="M10 70 Q10 50 40 50 Q70 50 70 70" stroke="currentColor" stroke-width="1.5" fill="none" opacity="0.4"/>
+            </svg>
+          </div>
+          <div>
+            <strong>Dr. Mohamed Suleiman</strong>
+            <p>Founder & Chairman — Soft Rose</p>
+          </div>
+        </div>
+        <div class="about__milestones reveal-up">
+          <div class="milestone">
+            <span class="milestone__year">1974</span>
+            <span class="milestone__event">Company Founded</span>
+          </div>
+          <div class="milestone">
+            <span class="milestone__year">1990s</span>
+            <span class="milestone__event">Expanded to Hotels & B2B</span>
+          </div>
+          <div class="milestone">
+            <span class="milestone__year">2000s</span>
+            <span class="milestone__event">Production Line Modernisation</span>
+          </div>
+          <div class="milestone">
+            <span class="milestone__year">2024</span>
+            <span class="milestone__event">50 Years of Excellence</span>
+          </div>
+        </div>
+      </div>
+      <div class="about__visual reveal-up">
+        <div class="about__card about__card--1">
+          <span class="about__card-num">50+</span>
+          <span class="about__card-label">Years of Trust</span>
+        </div>
+        <div class="about__card about__card--2">
+          <span class="about__card-num">100%</span>
+          <span class="about__card-label">Egyptian Capital</span>
+        </div>
+        <div class="about__card about__card--3">
+          <span class="about__card-num">12+</span>
+          <span class="about__card-label">Product Lines</span>
+        </div>
+        <div class="about__rings">
+          <div class="ring ring--1"></div>
+          <div class="ring ring--2"></div>
+          <div class="ring ring--3"></div>
+          <svg class="about__center-icon" viewBox="0 0 80 80" fill="none">
+            <path d="M40 10 C40 10, 60 20, 60 40 C60 60, 40 70, 40 70 C40 70, 20 60, 20 40 C20 20, 40 10, 40 10Z" stroke="currentColor" stroke-width="1.2" fill="none"/>
+            <circle cx="40" cy="40" r="8" fill="currentColor" opacity="0.2"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag reveal-up">Get in Touch</span>
+        <h2 class="section-title reveal-up">Partner With Us</h2>
+        <p class="section-desc reveal-up">Whether you're a retailer, hotel, hospital, or homeowner — we have the right solution for you.</p>
+      </div>
+      <div class="contact__grid">
+        <div class="contact__info reveal-up">
+          <div class="contact__item">
+            <div class="contact__icon">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0116 0z" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="1.5"/></svg>
+            </div>
+            <div>
+              <strong>Location</strong>
+              <p>Egypt — Serving the MENA Region</p>
+            </div>
+          </div>
+          <div class="contact__item">
+            <div class="contact__icon">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.01 1.18 2 2 0 012 .01h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07" stroke="currentColor" stroke-width="1.5"/></svg>
+            </div>
+            <div>
+              <strong>Phone</strong>
+              <p>+20 (0) Contact Us</p>
+            </div>
+          </div>
+          <div class="contact__item">
+            <div class="contact__icon">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="currentColor" stroke-width="1.5"/><polyline points="22,6 12,13 2,6" stroke="currentColor" stroke-width="1.5"/></svg>
+            </div>
+            <div>
+              <strong>Social</strong>
+              <a href="https://www.facebook.com/Softrose.company/" target="_blank" rel="noopener">Facebook: Softrose.company</a>
+            </div>
+          </div>
+          <div class="contact__categories">
+            <h4>We Serve:</h4>
+            <div class="contact__tags">
+              <span>Homes</span>
+              <span>Hotels</span>
+              <span>Hospitals</span>
+              <span>Restaurants</span>
+              <span>Corporate Offices</span>
+              <span>Retailers</span>
+            </div>
+          </div>
+        </div>
+        <form class="contact__form reveal-up" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="company">Company / Organization</label>
+            <input type="text" id="company" name="company" placeholder="Your company" />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="interest">Area of Interest</label>
+            <select id="interest" name="interest">
+              <option value="">Select a product category</option>
+              <option>Tissue Rolls (Jumpo, Mega, Smart)</option>
+              <option>Toilet Rolls (Dolphin, Jumpo)</option>
+              <option>Facial Tissues & Soft Packs</option>
+              <option>Kitchen Towels</option>
+              <option>Bulk / B2B Supply</option>
+              <option>Hotel & Hospitality</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group form-group--full">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell us about your requirements..."></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary form-submit" id="formSubmit">
+            <span>Send Inquiry</span>
+            <svg viewBox="0 0 24 24" fill="none"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" stroke="currentColor" stroke-width="1.5"/></svg>
+          </button>
+          <div class="form-success" id="formSuccess">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M22 11.08V12a10 10 0 11-5.93-9.14" stroke="currentColor" stroke-width="1.5"/><polyline points="22 4 12 14.01 9 11.01" stroke="currentColor" stroke-width="1.5"/></svg>
+            Thank you! We'll be in touch shortly.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <svg class="footer__logo-icon" viewBox="0 0 40 40" fill="none">
+            <path d="M20 4 C20 4, 32 11, 32 20 C32 29, 20 36, 20 36 C20 36, 8 29, 8 20 C8 11, 20 4, 20 4Z" stroke="currentColor" stroke-width="1.2" fill="none"/>
+            <circle cx="20" cy="20" r="4" fill="currentColor" opacity="0.5"/>
+          </svg>
+          <span>Soft Rose</span>
+          <p>Premium Paper Products — Since 1974</p>
+        </div>
+        <div class="footer__links">
+          <div class="footer__col">
+            <h5>Products</h5>
+            <a href="#products">Tissue Rolls</a>
+            <a href="#products">Facial Tissues</a>
+            <a href="#products">Kitchen Towels</a>
+            <a href="#products">Toilet Rolls</a>
+          </div>
+          <div class="footer__col">
+            <h5>Company</h5>
+            <a href="#about">About Us</a>
+            <a href="#about">Our History</a>
+            <a href="https://www.softrose.com.eg/jobs/" target="_blank">Careers</a>
+            <a href="#contact">Contact</a>
+          </div>
+          <div class="footer__col">
+            <h5>Connect</h5>
+            <a href="https://www.facebook.com/Softrose.company/" target="_blank" rel="noopener">Facebook</a>
+            <a href="https://www.softrose.com.eg" target="_blank">Official Website</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2024 Soft Rose — شركة سوفت روز. All rights reserved. 100% Egyptian Capital.</p>
+        <p>Concept redesign — Frontend only</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
